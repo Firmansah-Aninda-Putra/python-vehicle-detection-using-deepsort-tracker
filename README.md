@@ -1,0 +1,2 @@
+# python-vehicle-detection-using-deepsort-tracker
+PYTHON VEHICLE DETECTION USING DEEPSORT TRACKER ( MORE OPTIMIZATION FOR ACCURATION ) 
